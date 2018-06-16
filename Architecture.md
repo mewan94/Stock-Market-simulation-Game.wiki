@@ -28,6 +28,8 @@ Transaction = turn, type(deposit/withdraw), sender/receiver, amount
 
 - POST /player
   - Creates a new player and sends a JWT
+    -- request { name: 'Player Name' }
+    -- response JWT token 200
 - POST /transaction
   - Creates new transaction. Request should mention player, type and all other details
 - GET /player
