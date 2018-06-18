@@ -1,10 +1,10 @@
 APIBank: https://sm-bank.herokuapp.com/api/
 
 ---------------------------------------------------------------------
-add player : https://sm-bank.herokuapp.com/api/player
-type: post
-params: {"name" : name}
-response:"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoic2RmZCIsImJhbGFuY2UiOjEwMDB9.Cd7O7sFkCPf3lxDDc4KLUhSc6kOFEz_z69SKSX7F2Yw"
+add player : https://sm-bank.herokuapp.com/api/player \n
+type: post \n
+params: {"name" : name} \n
+response:"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoic2RmZCIsImJhbGFuY2UiOjEwMDB9.Cd7O7sFkCPf3lxDDc4KLUhSc6kOFEz_z69SKSX7F2Yw" \n
 
 ---------------------------------------------------------------------
 APIGame: 
