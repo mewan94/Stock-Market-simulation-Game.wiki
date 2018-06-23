@@ -112,6 +112,43 @@ response:
 }
 ```
 
+### Get Game Details
+
+url: /game
+
+type: GET
+
+response:
+```
+{
+	"playerList": [
+		"pubudu"
+	],
+	"stocks": [
+		{
+			"name": "ABC",
+			"sector": "sector1",
+			"price": 200
+		},
+		{
+			"name": "BCD",
+			"sector": "sector1",
+			"price": 200
+		},
+		{
+			"name": "CDE",
+			"sector": "sector2",
+			"price": 200
+		}
+	],
+	"gameStarted": false,
+	"gameEnded": false,
+	"turn": -1,
+	"gameAdmin": "pubudu",
+	"gameID": "43j5xo"
+}
+```
+
 ### Join Game
 
 url: /game/{gameid}
