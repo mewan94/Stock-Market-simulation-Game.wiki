@@ -114,7 +114,7 @@ response:
 
 ### Get Game Details
 
-url: /game
+url: /game/{gameid}
 
 type: GET
 
