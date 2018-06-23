@@ -69,7 +69,7 @@ response: 200 OK
 
 
 # Game API
-{{ url }}/api
+192.168.137.185:8080/api
  
 ### Create Game
 
