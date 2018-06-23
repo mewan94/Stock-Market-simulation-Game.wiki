@@ -112,3 +112,44 @@ response:
 }
 ```
 
+### Create Game
+
+url: /game/{gameid}
+
+type: POST
+
+params: 
+```
+{
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA"	
+}
+```
+
+response:
+```
+{
+	"playerList": [
+		"pubudu",
+		"mewan"
+	],
+	"stocks": [
+		{
+			"name": "ABC",
+			"sector": "sector1",
+			"price": 200
+		},
+		{
+			"name": "BCD",
+			"sector": "sector1",
+			"price": 200
+		},
+		{
+			"name": "CDE",
+			"sector": "sector2",
+			"price": 200
+		}
+	],
+	"gameAdmin": "pubudu",
+	"gameID": "flb1tn"
+}
+```
