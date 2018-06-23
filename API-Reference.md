@@ -69,7 +69,7 @@ response: 200 OK
 
 
 # Game API
-192.168.137.185:8080/api
+https://sm-stockmarket.herokuapp.com/api
  
 ### Create Game
 
