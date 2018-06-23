@@ -112,7 +112,7 @@ response:
 }
 ```
 
-### Create Game
+### Join Game
 
 url: /game/{gameid}
 
@@ -152,4 +152,38 @@ response:
 	"gameAdmin": "pubudu",
 	"gameID": "flb1tn"
 }
+```
+
+### Get Stocks
+
+url: /game/{gameid}/stocks
+
+type: POST
+
+params: 
+```
+{
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA"	
+}
+```
+
+response:
+```
+[
+	{
+		"name": "ABC",
+		"sector": "sector1",
+		"price": 200
+	},
+	{
+		"name": "BCD",
+		"sector": "sector1",
+		"price": 200
+	},
+	{
+		"name": "CDE",
+		"sector": "sector2",
+		"price": 200
+	}
+]
 ```
