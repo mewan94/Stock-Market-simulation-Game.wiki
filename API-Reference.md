@@ -1,17 +1,114 @@
-# APIBank: https://sm-bank.herokuapp.com/api/
+# Bank API
+https://sm-bank.herokuapp.com/api/
 
-### add player : https://sm-bank.herokuapp.com/api/player <br>
-type: post <br>
-params: {"name" : name} <br>
-response:"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoic2RmZCIsImJhbGFuY2UiOjEwMDB9.Cd7O7sFkCPf3lxDDc4KLUhSc6kOFEz_z69SKSX7F2Yw" <br>
-***
+### New account
+
+url: /player
+
+type: POST
+
+params: 
+```
+{
+	"name": "pubudu"
+} 
+```
+
+response:
+```
+"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoic2RmZCIsImJhbGFuY2UiOjEwMDB9.Cd7O7sFkCPf3lxDDc4KLUhSc6kOFEz_z69SKSX7F2Yw"
+```
+
+### Check balance
+
+url: /player/{playername}
+
+type: GET
+
+response:
+```
+{
+	"name": "palyername",
+	"balance": 1000
+}
+```
+
+### Withdraw Money
+
+url: /player/transaction
+
+type: POST
+
+params: 
+```
+{
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoicHVidWR1IiwiYmFsYW5jZSI6MTAwMH0._KLE4MbboDLflB9ACD4xE4-GWGCm0-DX2z528rBXkZA",
+	"type": "withdraw",
+	"amount": 500
+}
+```
+
+response: 200 OK
+
+### Deposit Money
+
+url: /player/transaction
+
+type: POST
+
+params: 
+```
+{
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoicHVidWR1IiwiYmFsYW5jZSI6MTAwMH0._KLE4MbboDLflB9ACD4xE4-GWGCm0-DX2z528rBXkZA",
+	"type": "deposit",
+	"amount": 500
+}
+```
+
+response: 200 OK
 
 
-# APIGame:
+# Game API
+{{ url }}/api
  
-### start game: APIGame/game <br>
-type: post <br>
-params: {"token":token} <br>
-response: <br>
+### Create Game
 
-***
+url: /game
+
+type: POST
+
+params: 
+```
+{
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoicHVidWR1IiwiYmFsYW5jZSI6MTAwMH0._KLE4MbboDLflB9ACD4xE4-GWGCm0-DX2z528rBXkZA"	
+}
+```
+
+response:
+```
+{
+	"playerList": [
+		"pubudu"
+	],
+	"stocks": [
+		{
+			"name": "ABC",
+			"sector": "sector1",
+			"price": 200
+		},
+		{
+			"name": "BCD",
+			"sector": "sector1",
+			"price": 200
+		},
+		{
+			"name": "CDE",
+			"sector": "sector2",
+			"price": 200
+		}
+	],
+	"gameAdmin": "pubudu",
+	"gameID": "ti4m7l"
+}
+```
+
