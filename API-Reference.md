@@ -191,6 +191,23 @@ response:
 }
 ```
 
+### StartGame
+
+url: /game/{gameid}/start
+
+type: POST
+
+params: 
+```
+{
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA"	
+}
+```
+
+response: `200 OK`
+
+*only game admin can do this 
+
 ### Get Stocks
 
 url: /game/{gameid}/stocks
