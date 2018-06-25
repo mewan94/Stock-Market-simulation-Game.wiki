@@ -241,3 +241,69 @@ response:
 	}
 ]
 ```
+
+# Broker API
+{{ url }}/api
+ 
+### Buy Stocks
+
+url: /broker/buy
+
+type: POST
+
+params: 
+```
+{
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA",
+	"gameid": "hsfik",
+	"amount": 500
+}
+```
+
+response:
+```
+200 OK
+```
+
+### Sell Stocks
+
+url: /broker/sell
+
+type: POST
+
+params: 
+```
+{
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA",
+	"gameid": "hsfik",
+	"amount": 500
+}
+```
+
+response:
+```
+200 OK
+```
+
+
+
+---
+
+# Template
+{{ url }}/api
+
+### Title
+
+url: /game
+
+type: POST
+
+params: 
+```
+
+```
+
+response:
+```
+
+```
