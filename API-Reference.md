@@ -254,15 +254,19 @@ type: POST
 params: 
 ```
 {
-	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA",
-	"gameid": "hsfik",
-	"amount": 500
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA"	,
+	"gameid": "rs41c9",
+	"stock": "NATIONAL DEVELOPMENT BANK PLC",
+	"amount": 5
 }
 ```
 
-response:
+response: 200
 ```
-200 OK
+{
+	"name": "mewan",
+	"balance": 465
+}
 ```
 
 ### Sell Stocks
@@ -274,15 +278,19 @@ type: POST
 params: 
 ```
 {
-	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA",
-	"gameid": "hsfik",
-	"amount": 500
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA"	,
+	"gameid": "rs41c9",
+	"stock": "NATIONAL DEVELOPMENT BANK PLC",
+	"amount": 5
 }
 ```
 
-response:
+response: 200
 ```
-200 OK
+{
+	"name": "mewan",
+	"balance": 1000
+}
 ```
 
 
