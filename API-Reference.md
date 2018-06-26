@@ -254,10 +254,10 @@ type: POST
 params: 
 ```
 {
-	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA"	,
-	"gameid": "rs41c9",
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoicHVidWR1IiwiYmFsYW5jZSI6MTAwMH0._KLE4MbboDLflB9ACD4xE4-GWGCm0-DX2z528rBXkZA"	,
+	"gameid": "rbpwve",
 	"stock": "NATIONAL DEVELOPMENT BANK PLC",
-	"amount": 5
+	"amount": 3
 }
 ```
 
@@ -278,10 +278,10 @@ type: POST
 params: 
 ```
 {
-	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibWV3YW4iLCJiYWxhbmNlIjoxMDAwfQ.1DvmzLQ9VqTaizbhJi8jTvRfTnjU1_8eOYnIAjKpjzA"	,
-	"gameid": "rs41c9",
+	"token": "eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoicHVidWR1IiwiYmFsYW5jZSI6MTAwMH0._KLE4MbboDLflB9ACD4xE4-GWGCm0-DX2z528rBXkZA"	,
+	"gameid": "rbpwve",
 	"stock": "NATIONAL DEVELOPMENT BANK PLC",
-	"amount": 5
+	"amount": 3
 }
 ```
 
